@@ -19,7 +19,7 @@ Points:
 - Check if everyone has access to resources:
 > * [Event Planning Github Repository](https://github.com/lachlanin4/EventPlanningExample)
 > * [Miro Planning Board](https://miro.com/app/board/uXjVM0-nec0=/)
-
+> * [Canva Design](https://www.canva.com/design/DAFpLBWLOOg/65VZFtB8gokJMOZrd6NPZQ/edit?utm_content=DAFpLBWLOOg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 Minutes:
 --------
 
