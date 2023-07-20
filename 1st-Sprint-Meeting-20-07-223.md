@@ -17,8 +17,8 @@ Points:
 - Discuss roles
 - Confirm work approach and mechanisms of communication
 - Check if everyone has access to resources:
-* [Event Planning Github Repository](https://github.com/lachlanin4/EventPlanningExample)
-* [Miro Planning Board](https://miro.com/app/board/uXjVM0-nec0=/)
+> * [Event Planning Github Repository](https://github.com/lachlanin4/EventPlanningExample)
+> * [Miro Planning Board](https://miro.com/app/board/uXjVM0-nec0=/)
 
 Minutes:
 --------
