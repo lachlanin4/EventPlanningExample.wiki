@@ -61,4 +61,4 @@ Minutes:
 * Amira: Use it for brainstorming Retrospective - use sticky notes.
 * "Lachlan shares screen and Amira goes through how it should be used."
 * Amira: Departs.
-* "team experiment with miro>"
+* "team experiment with miro"
