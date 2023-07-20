@@ -1,0 +1,1 @@
+This is the minutes of the 1st sprint meeting
